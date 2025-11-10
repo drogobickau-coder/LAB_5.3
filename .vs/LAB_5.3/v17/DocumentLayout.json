@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\drogo\\source\\repos\\LAB_5.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CDE86A0-3E48-4106-B82E-DF04C6B036A2}|LAB_5.3\\LAB_5.3.vcxproj|C:\\Users\\drogo\\source\\repos\\LAB_5.3\\LAB_5.3\\LAB_5.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1CDE86A0-3E48-4106-B82E-DF04C6B036A2}|LAB_5.3\\LAB_5.3.vcxproj|solutionrelative:LAB_5.3\\LAB_5.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C27EE0A3-6CAB-276C-4D9C-098023401AD4}|UnitTest5.3\\UnitTest5.3.vcxproj|C:\\Users\\drogo\\source\\repos\\LAB_5.3\\UnitTest5.3\\UnitTest5.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C27EE0A3-6CAB-276C-4D9C-098023401AD4}|UnitTest5.3\\UnitTest5.3.vcxproj|solutionrelative:UnitTest5.3\\UnitTest5.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest5.3.cpp",
+              "DocumentMoniker": "C:\\Users\\drogo\\source\\repos\\LAB_5.3\\UnitTest5.3\\UnitTest5.3.cpp",
+              "RelativeDocumentMoniker": "UnitTest5.3\\UnitTest5.3.cpp",
+              "ToolTip": "C:\\Users\\drogo\\source\\repos\\LAB_5.3\\UnitTest5.3\\UnitTest5.3.cpp",
+              "RelativeToolTip": "UnitTest5.3\\UnitTest5.3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T11:02:43.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LAB_5.3.cpp",
+              "DocumentMoniker": "C:\\Users\\drogo\\source\\repos\\LAB_5.3\\LAB_5.3\\LAB_5.3.cpp",
+              "RelativeDocumentMoniker": "LAB_5.3\\LAB_5.3.cpp",
+              "ToolTip": "C:\\Users\\drogo\\source\\repos\\LAB_5.3\\LAB_5.3\\LAB_5.3.cpp",
+              "RelativeToolTip": "LAB_5.3\\LAB_5.3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-10T10:53:22.711Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
